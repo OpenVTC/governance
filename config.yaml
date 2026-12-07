@@ -132,5 +132,5 @@ repositories:
   - name: openvti-keyring
     teams:
       openvtc-admins: admin
-      openvti-keyring-maintainers: maintain
+      openvti-keyring-maintainers: admin
     visibility: public
