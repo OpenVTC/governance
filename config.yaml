@@ -134,3 +134,8 @@ repositories:
       openvtc-admins: admin
       openvti-keyring-maintainers: admin
     visibility: public
+  - name: vta-developer-kit
+    teams:
+      openvtc-admins: admin
+      openvtc-maintainers: maintain
+    visibility: public
